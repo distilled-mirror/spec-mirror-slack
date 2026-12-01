@@ -1877,6 +1877,8 @@
       "User"
     ],
     "compatible_api_methods": [
+      "slackbot.skillSets.info",
+      "slackbot.skillSets.list",
       "slackbot.skills.info",
       "slackbot.skills.list"
     ],
@@ -1893,6 +1895,13 @@
       "User"
     ],
     "compatible_api_methods": [
+      "slackbot.skillSets.create",
+      "slackbot.skillSets.delete",
+      "slackbot.skillSets.items.add",
+      "slackbot.skillSets.items.remove",
+      "slackbot.skillSets.library.add",
+      "slackbot.skillSets.library.remove",
+      "slackbot.skillSets.update",
       "slackbot.skills.create",
       "slackbot.skills.delete",
       "slackbot.skills.library.add",

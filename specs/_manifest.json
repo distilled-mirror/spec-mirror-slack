@@ -1,6 +1,6 @@
 {
   "source": "https://docs.slack.dev",
-  "count": 362,
+  "count": 373,
   "pages": [
     {
       "url": "https://docs.slack.dev/reference/scopes.json",
@@ -683,6 +683,14 @@
       "file": "methods/apps.uninstall.json"
     },
     {
+      "url": "https://docs.slack.dev/reference/methods/apps.user.connection.bulkUpdate.json",
+      "file": "methods/apps.user.connection.bulkUpdate.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/apps.user.connection.requestAuth.json",
+      "file": "methods/apps.user.connection.requestAuth.json"
+    },
+    {
       "url": "https://docs.slack.dev/reference/methods/apps.user.connection.update.json",
       "file": "methods/apps.user.connection.update.json"
     },
@@ -1269,6 +1277,42 @@
     {
       "url": "https://docs.slack.dev/reference/methods/slackbot.skills.update.json",
       "file": "methods/slackbot.skills.update.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/slackbot.skillSets.create.json",
+      "file": "methods/slackbot.skillSets.create.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/slackbot.skillSets.delete.json",
+      "file": "methods/slackbot.skillSets.delete.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/slackbot.skillSets.info.json",
+      "file": "methods/slackbot.skillSets.info.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/slackbot.skillSets.items.add.json",
+      "file": "methods/slackbot.skillSets.items.add.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/slackbot.skillSets.items.remove.json",
+      "file": "methods/slackbot.skillSets.items.remove.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/slackbot.skillSets.library.add.json",
+      "file": "methods/slackbot.skillSets.library.add.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/slackbot.skillSets.library.remove.json",
+      "file": "methods/slackbot.skillSets.library.remove.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/slackbot.skillSets.list.json",
+      "file": "methods/slackbot.skillSets.list.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/slackbot.skillSets.update.json",
+      "file": "methods/slackbot.skillSets.update.json"
     },
     {
       "url": "https://docs.slack.dev/reference/methods/stars.add.json",
