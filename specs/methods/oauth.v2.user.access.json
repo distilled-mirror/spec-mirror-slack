@@ -71,7 +71,7 @@
         "type": "string",
         "desc": "The type of access token.",
         "enum": [
-          "user"
+          "Bearer"
         ]
       },
       "scope": {

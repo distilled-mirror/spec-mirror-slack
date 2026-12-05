@@ -43,7 +43,7 @@
         "maxLength": 2048
       },
       "type": {
-        "desc": "Type of the bookmark i.e link.",
+        "desc": "Type of the bookmark: `link`, or `local_folder` to create a folder.",
         "type": "string"
       },
       "emoji": {
@@ -64,7 +64,7 @@
       },
       "parent_id": {
         "type": "string",
-        "desc": "Id of this bookmark's parent"
+        "desc": "ID of the folder to add this link to. Must be a `local_folder` bookmark."
       }
     }
   },
@@ -148,7 +148,7 @@
       "desc": "Bookmark limit reached for channel."
     },
     "too_many_tabs": {
-      "desc": "tab limit reached for channel."
+      "desc": "The channel has reached its limit of 15 tabs. Each folder takes one tab."
     },
     "too_many_requests": {
       "desc": "Too many concurrent requests. Please retry."
