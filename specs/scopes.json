@@ -1989,6 +1989,31 @@
     "scope_families": []
   },
   {
+    "name": "todos:read",
+    "description": "View a user's to-dos",
+    "token_types": [
+      "User"
+    ],
+    "compatible_api_methods": [
+      "todos.list"
+    ],
+    "compatible_events": [],
+    "scope_families": []
+  },
+  {
+    "name": "todos:write",
+    "description": "Create and update a user's to-dos",
+    "token_types": [
+      "User"
+    ],
+    "compatible_api_methods": [
+      "todos.create",
+      "todos.update"
+    ],
+    "compatible_events": [],
+    "scope_families": []
+  },
+  {
     "name": "tokens.basic",
     "description": "Execute methods without needing a scope",
     "token_types": [

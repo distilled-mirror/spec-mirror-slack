@@ -1,6 +1,6 @@
 {
   "source": "https://docs.slack.dev",
-  "count": 373,
+  "count": 376,
   "pages": [
     {
       "url": "https://docs.slack.dev/reference/scopes.json",
@@ -1361,6 +1361,18 @@
     {
       "url": "https://docs.slack.dev/reference/methods/team.profile.get.json",
       "file": "methods/team.profile.get.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/todos.create.json",
+      "file": "methods/todos.create.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/todos.list.json",
+      "file": "methods/todos.list.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/todos.update.json",
+      "file": "methods/todos.update.json"
     },
     {
       "url": "https://docs.slack.dev/reference/methods/tooling.tokens.rotate.json",
