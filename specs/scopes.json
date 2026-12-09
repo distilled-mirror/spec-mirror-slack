@@ -1115,9 +1115,6 @@
     ],
     "compatible_events": [
       "file_change",
-      "file_comment_added",
-      "file_comment_deleted",
-      "file_comment_edited",
       "file_created",
       "file_deleted",
       "file_public",
