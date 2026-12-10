@@ -1911,6 +1911,19 @@
     ]
   },
   {
+    "name": "slackbot.metrics:read",
+    "description": "View Slackbot feedback and traces in an organization",
+    "token_types": [
+      "User"
+    ],
+    "compatible_api_methods": [
+      "slackbot.feedback.list",
+      "slackbot.traces.list"
+    ],
+    "compatible_events": [],
+    "scope_families": []
+  },
+  {
     "name": "stars:read",
     "description": "View a user's starred messages and files",
     "token_types": [

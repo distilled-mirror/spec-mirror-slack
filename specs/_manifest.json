@@ -1,6 +1,6 @@
 {
   "source": "https://docs.slack.dev",
-  "count": 376,
+  "count": 378,
   "pages": [
     {
       "url": "https://docs.slack.dev/reference/scopes.json",
@@ -1251,6 +1251,10 @@
       "file": "methods/search.messages.json"
     },
     {
+      "url": "https://docs.slack.dev/reference/methods/slackbot.feedback.list.json",
+      "file": "methods/slackbot.feedback.list.json"
+    },
+    {
       "url": "https://docs.slack.dev/reference/methods/slackbot.skills.create.json",
       "file": "methods/slackbot.skills.create.json"
     },
@@ -1313,6 +1317,10 @@
     {
       "url": "https://docs.slack.dev/reference/methods/slackbot.skillSets.update.json",
       "file": "methods/slackbot.skillSets.update.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/slackbot.traces.list.json",
+      "file": "methods/slackbot.traces.list.json"
     },
     {
       "url": "https://docs.slack.dev/reference/methods/stars.add.json",
