@@ -24,6 +24,8 @@
       "User"
     ],
     "compatible_api_methods": [
+      "admin.analytics.channels.activity",
+      "admin.analytics.channels.metadata",
       "admin.analytics.getFile",
       "admin.analytics.members.activity",
       "admin.analytics.members.metadata",
@@ -490,12 +492,15 @@
   },
   {
     "name": "app_configurations:read",
-    "description": "Read app configuration info via App Manifest APIs. When used by a manager app, access is restricted to apps created by that manager app.",
+    "description": "Read app configuration info via App Manifest APIs. When used by a manager app, access is restricted to apps the manager app manages.",
     "token_types": [
+      "Bot",
+      "User",
       "Configuration"
     ],
     "scope_families": [],
     "compatible_api_methods": [
+      "apps.collaborators.list",
       "apps.manifest.export",
       "functions.distributions.permissions.list"
     ],
@@ -503,12 +508,18 @@
   },
   {
     "name": "app_configurations:write",
-    "description": "Create apps and write app configuration info via App Manifest APIs. When used by a manager app, access is restricted to apps created by that manager app.",
+    "description": "Create apps and write app configuration info via App Manifest APIs. When used by a manager app, access is restricted to apps the manager app manages.",
     "token_types": [
+      "Bot",
+      "User",
       "Configuration"
     ],
     "scope_families": [],
     "compatible_api_methods": [
+      "apps.collaborators.add",
+      "apps.collaborators.remove",
+      "apps.connectManager",
+      "apps.disconnectManager",
       "apps.icon.set",
       "apps.managed.permissions.set",
       "apps.manifest.create",
@@ -1466,7 +1477,10 @@
       "Bot",
       "User"
     ],
-    "compatible_api_methods": [],
+    "compatible_api_methods": [
+      "apps.managed.teamAccess.revoke",
+      "apps.managedInstall"
+    ],
     "compatible_events": [],
     "scope_families": []
   },
@@ -1550,6 +1564,7 @@
     "name": "mpim:write",
     "description": "Start group direct messages with people",
     "token_types": [
+      "Bot",
       "User",
       "Legacy Bot"
     ],

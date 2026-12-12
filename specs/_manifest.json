@@ -1,6 +1,6 @@
 {
   "source": "https://docs.slack.dev",
-  "count": 378,
+  "count": 387,
   "pages": [
     {
       "url": "https://docs.slack.dev/reference/scopes.json",
@@ -13,6 +13,14 @@
     {
       "url": "https://docs.slack.dev/objects.json",
       "file": "objects.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/admin.analytics.channels.activity.json",
+      "file": "methods/admin.analytics.channels.activity.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/admin.analytics.channels.metadata.json",
+      "file": "methods/admin.analytics.channels.metadata.json"
     },
     {
       "url": "https://docs.slack.dev/reference/methods/admin.analytics.getFile.json",
@@ -607,8 +615,24 @@
       "file": "methods/apps.auth.external.get.json"
     },
     {
+      "url": "https://docs.slack.dev/reference/methods/apps.collaborators.add.json",
+      "file": "methods/apps.collaborators.add.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/apps.collaborators.list.json",
+      "file": "methods/apps.collaborators.list.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/apps.collaborators.remove.json",
+      "file": "methods/apps.collaborators.remove.json"
+    },
+    {
       "url": "https://docs.slack.dev/reference/methods/apps.connections.open.json",
       "file": "methods/apps.connections.open.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/apps.connectManager.json",
+      "file": "methods/apps.connectManager.json"
     },
     {
       "url": "https://docs.slack.dev/reference/methods/apps.datastore.bulkDelete.json",
@@ -647,6 +671,10 @@
       "file": "methods/apps.datastore.update.json"
     },
     {
+      "url": "https://docs.slack.dev/reference/methods/apps.disconnectManager.json",
+      "file": "methods/apps.disconnectManager.json"
+    },
+    {
       "url": "https://docs.slack.dev/reference/methods/apps.event.authorizations.list.json",
       "file": "methods/apps.event.authorizations.list.json"
     },
@@ -657,6 +685,14 @@
     {
       "url": "https://docs.slack.dev/reference/methods/apps.managed.permissions.set.json",
       "file": "methods/apps.managed.permissions.set.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/apps.managed.teamAccess.revoke.json",
+      "file": "methods/apps.managed.teamAccess.revoke.json"
+    },
+    {
+      "url": "https://docs.slack.dev/reference/methods/apps.managedInstall.json",
+      "file": "methods/apps.managedInstall.json"
     },
     {
       "url": "https://docs.slack.dev/reference/methods/apps.manifest.create.json",
