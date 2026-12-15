@@ -123,5 +123,6 @@
     "rate_limited": {
       "desc": "The organization has made too many calls to this method in a short amount of time. Wait and try again."
     }
-  }
+  },
+  "json_input_supported": true
 }
