@@ -152,6 +152,7 @@
     "compatible_api_methods": [
       "oversight.chat.delete",
       "oversight.chat.restore",
+      "oversight.chat.tombstone",
       "oversight.chat.update"
     ],
     "compatible_events": [],
@@ -226,8 +227,7 @@
       "admin.conversations.setConversationPrefs",
       "admin.conversations.setCustomRetention",
       "admin.conversations.setTeams",
-      "admin.conversations.unarchive",
-      "admin.conversations.unlinkObjects"
+      "admin.conversations.unarchive"
     ],
     "compatible_events": [],
     "scope_families": [
@@ -540,7 +540,9 @@
       "Legacy Bot"
     ],
     "compatible_api_methods": [],
-    "compatible_events": [],
+    "compatible_events": [
+      "app_mention"
+    ],
     "scope_families": []
   },
   {
@@ -551,7 +553,6 @@
       "Legacy Bot"
     ],
     "compatible_api_methods": [
-      "assistant.threads.setStatus",
       "assistant.threads.setSuggestedPrompts",
       "assistant.threads.setTitle"
     ],
@@ -704,22 +705,10 @@
       "conversations.replies"
     ],
     "compatible_events": [
-      "assistant_app_thread",
-      "channel_convert_to_private",
       "channel_history_changed",
-      "channel_posting_permissions",
-      "document_mention",
-      "ekm_access_denied",
-      "me_message",
       "message",
       "message.channels",
-      "message.session",
-      "message_changed",
-      "message_deleted",
-      "message_replied",
-      "reminder_add",
-      "reply_broadcast",
-      "thread_broadcast"
+      "message.session"
     ],
     "scope_families": []
   },
@@ -772,7 +761,6 @@
       "conversations.info",
       "conversations.list",
       "conversations.members",
-      "conversations.open",
       "users.conversations"
     ],
     "compatible_events": [
@@ -1166,23 +1154,11 @@
       "conversations.replies"
     ],
     "compatible_events": [
-      "assistant_app_thread",
-      "channel_convert_to_private",
       "channel_history_changed",
-      "channel_posting_permissions",
-      "document_mention",
-      "ekm_access_denied",
       "group_history_changed",
-      "me_message",
       "message",
       "message.groups",
-      "message.session",
-      "message_changed",
-      "message_deleted",
-      "message_replied",
-      "reminder_add",
-      "reply_broadcast",
-      "thread_broadcast"
+      "message.session"
     ],
     "scope_families": []
   },
@@ -1198,7 +1174,6 @@
       "conversations.info",
       "conversations.list",
       "conversations.members",
-      "conversations.open",
       "users.conversations"
     ],
     "compatible_events": [
@@ -1293,6 +1268,18 @@
     "scope_families": []
   },
   {
+    "name": "identity.basic",
+    "description": "View basic information about a user's identity",
+    "token_types": [
+      "User"
+    ],
+    "compatible_api_methods": [
+      "users.identity"
+    ],
+    "compatible_events": [],
+    "scope_families": []
+  },
+  {
     "name": "im:history",
     "description": "View messages and other content in direct messages that your Slack app has been added to",
     "token_types": [
@@ -1305,21 +1292,9 @@
       "conversations.replies"
     ],
     "compatible_events": [
-      "assistant_app_thread",
-      "channel_convert_to_private",
-      "channel_posting_permissions",
-      "document_mention",
-      "ekm_access_denied",
       "im_history_changed",
-      "me_message",
       "message",
-      "message.im",
-      "message_changed",
-      "message_deleted",
-      "message_replied",
-      "reminder_add",
-      "reply_broadcast",
-      "thread_broadcast"
+      "message.im"
     ],
     "scope_families": []
   },
@@ -1357,7 +1332,6 @@
       "conversations.close",
       "conversations.create",
       "conversations.invite",
-      "conversations.kick",
       "conversations.leave",
       "conversations.mark",
       "conversations.open",
@@ -1522,21 +1496,9 @@
       "conversations.replies"
     ],
     "compatible_events": [
-      "assistant_app_thread",
-      "channel_convert_to_private",
       "channel_history_changed",
-      "channel_posting_permissions",
-      "document_mention",
-      "ekm_access_denied",
-      "me_message",
       "message",
-      "message.mpim",
-      "message_changed",
-      "message_deleted",
-      "message_replied",
-      "reminder_add",
-      "reply_broadcast",
-      "thread_broadcast"
+      "message.mpim"
     ],
     "scope_families": []
   },
@@ -1552,7 +1514,6 @@
       "conversations.info",
       "conversations.list",
       "conversations.members",
-      "conversations.open",
       "users.conversations"
     ],
     "compatible_events": [
@@ -1573,7 +1534,6 @@
       "conversations.close",
       "conversations.create",
       "conversations.invite",
-      "conversations.kick",
       "conversations.leave",
       "conversations.mark",
       "conversations.open",
@@ -1625,8 +1585,7 @@
     ],
     "compatible_events": [
       "pin_added",
-      "pin_removed",
-      "workflow_step_deleted"
+      "pin_removed"
     ],
     "scope_families": []
   },
@@ -2163,13 +2122,10 @@
       "Legacy Bot"
     ],
     "compatible_api_methods": [
-      "apps.user.connection.update",
       "users.setActive",
       "users.setPresence"
     ],
-    "compatible_events": [
-      "user_connection"
-    ],
+    "compatible_events": [],
     "scope_families": []
   },
   {
